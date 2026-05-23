@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Helan 👋
 
-<!--
-**helan-ab/helan-ab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Informatics student at TH Augsburg interested in software engineering, frontend development and modern web technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+- Angular
+- React
+- JavaScript / TypeScript
+- HTML
+- SCSS
+- SQL / PostgreSQL
+- Git
+- REST APIs
+- Figma
+
+---
+
+## Experience
+
+### adesso SE — Software Development Intern
+- Angular & TypeScript
+- REST APIs
+- Testing & CI/CD
+- Agile Development
+
+---
+
+## Projects
+
+- GradeCourseManager — Angular application for managing semesters, courses and grades.
+- AirportRide — University project for a modern airport transfer booking platform.
+- Ta& Law AI Assistant — University project focused on AI-supported tax and legal assistance.
+  
